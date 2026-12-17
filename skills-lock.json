@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "clonecn": {
+      "commit": "1f4faafe008abb131324ed3c948917698d478c24",
+      "computedHash": "b245f84601e96f274020d16c0d38671aee67673fc6737c1886549e357f41d8d0",
+      "skillPath": "skills/clonecn/SKILL.md",
+      "source": "hunvreus/clonecn",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
