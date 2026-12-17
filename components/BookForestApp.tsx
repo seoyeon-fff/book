@@ -434,11 +434,11 @@ export default function BookForestApp() {
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#1E4D3B] text-lg font-bold text-white shadow-sm">
               숲
             </span>
-            <div>
-              <span className="block text-lg font-bold tracking-tight text-[#1E4D3B]">
+            <div className="min-w-0">
+              <span className="block whitespace-nowrap text-base font-bold tracking-tight text-[#1E4D3B] sm:text-lg">
                 인천광역시 책숲
               </span>
-              <span className="block text-xs text-stone-500">
+              <span className="hidden whitespace-nowrap text-xs text-stone-500 sm:block">
                 인천광역시 공공 도서 대여 서비스
               </span>
             </div>
@@ -452,7 +452,7 @@ export default function BookForestApp() {
                   key={tab.id}
                   type="button"
                   onClick={() => setActiveNav(tab.id)}
-                  className={`border-b-2 py-2 text-base font-semibold transition-colors ${
+                  className={`shrink-0 whitespace-nowrap border-b-2 py-2 text-base font-semibold transition-colors ${
                     isActive
                       ? "border-[#1E4D3B] text-[#1E4D3B]"
                       : "border-transparent text-stone-600 hover:text-stone-900"
@@ -470,7 +470,7 @@ export default function BookForestApp() {
               onClick={() => setLargeFont((prev) => !prev)}
               aria-pressed={largeFont}
               aria-label="글자 크기 키우기"
-              className={`rounded-full border px-2.5 py-1.5 text-xs font-bold transition-colors ${
+              className={`shrink-0 whitespace-nowrap rounded-full border px-2.5 py-1.5 text-xs font-bold transition-colors ${
                 largeFont
                   ? "border-[#1E4D3B] bg-[#1E4D3B] text-white"
                   : "border-stone-200 bg-white text-stone-700 hover:bg-stone-50"
@@ -482,7 +482,7 @@ export default function BookForestApp() {
             <button
               type="button"
               onClick={() => setActiveNav("mypage")}
-              className="flex items-center gap-1.5 rounded-full bg-[#1E4D3B]/10 px-3 py-1.5 text-xs font-bold text-[#1E4D3B] hover:bg-[#1E4D3B]/15 sm:text-sm"
+              className="flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#1E4D3B]/10 px-3 py-1.5 text-xs font-bold text-[#1E4D3B] hover:bg-[#1E4D3B]/15 sm:text-sm"
             >
               <span>대여 중</span>
               <span className="rounded-full bg-[#1E4D3B] px-1.5 py-0.5 text-[11px] text-white">
@@ -590,7 +590,7 @@ export default function BookForestApp() {
                   e.preventDefault();
                   setLoginModalOpen(true);
                 }}
-                className="rounded-full border border-[#1E4D3B]/30 px-3 py-1.5 text-xs font-semibold text-[#1E4D3B] transition-colors hover:bg-[#1E4D3B]/10 sm:text-sm"
+                className="shrink-0 whitespace-nowrap rounded-full border border-[#1E4D3B]/30 px-3 py-1.5 text-xs font-semibold text-[#1E4D3B] transition-colors hover:bg-[#1E4D3B]/10 sm:text-sm"
               >
                 로그인
               </a>
